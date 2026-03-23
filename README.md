@@ -2,7 +2,6 @@
 
 This repository contains the implementation and analysis for three speech and audio AI tasks covering manual cepstral feature extraction, speaker recognition paper reproduction, and ethical auditing in speech systems. The assignment uses Python, PyTorch, and Hugging Face tools, and is organized question-wise for clarity and reproducibility. :contentReference[oaicite:0]{index=0}
 
----
 
 ## Assignment Overview
 
@@ -17,7 +16,6 @@ This section focuses on the paper *Disentangled Representation Learning for Envi
 ### Question 3: Ethical Auditing & Documentation Debt Mitigation
 This part performs an ethical audit on a public audio dataset to identify representation bias and documentation debt. It also includes a privacy-preserving voice transformation module, a fairness-aware loss added to a speech model training loop, and validation using audio quality or proxy evaluation methods to ensure that the transformed speech remains acceptable and useful. :contentReference[oaicite:4]{index=4}
 
----
 
 ## Repository Structure
 
