@@ -1,0 +1,29 @@
+{
+  "results": [
+    {
+      "transformation": "M_old to F_young",
+      "dnsmos_original": 3.428,
+      "dnsmos_transformed": 3.445,
+      "delta": 0.017,
+      "fad_proxy": 0.0049,
+      "acceptable": "Yes"
+    },
+    {
+      "transformation": "F_young to M_old",
+      "dnsmos_original": 3.429,
+      "dnsmos_transformed": 3.422,
+      "delta": -0.007,
+      "fad_proxy": 0.0031,
+      "acceptable": "Yes"
+    },
+    {
+      "transformation": "M_young to F_mid",
+      "dnsmos_original": 3.427,
+      "dnsmos_transformed": 3.429,
+      "delta": 0.002,
+      "fad_proxy": 0.0041,
+      "acceptable": "Yes"
+    }
+  ],
+  "avg_fad": 0.004033333333333333
+}

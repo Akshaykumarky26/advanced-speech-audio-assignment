@@ -1,0 +1,60 @@
+{
+  "description": "Audio manifest for CSL7110 Assignment 1 Q1 experiments",
+  "hyperparameters": {
+    "pre_emphasis_alpha": 0.97,
+    "frame_length_ms": 25.0,
+    "frame_shift_ms": 10.0,
+    "window_type": "hamming",
+    "nfft": 512,
+    "n_mel_filters": 26,
+    "n_mfcc": 13,
+    "delta_N": 2,
+    "lifter_L": 22,
+    "vuv_threshold": 0.35,
+    "f0_min_hz": 50,
+    "f0_max_hz": 500,
+    "low_q_lifter_cutoff_ms": 1.5,
+    "wav2vec2_model": "facebook/wav2vec2-base-960h",
+    "sample_rate": 16000
+  },
+  "audio_files": [
+    {
+      "id": "1089-134686-0001",
+      "path": "data/1089-134686-0001.wav",
+      "transcript": "HE HOPED THERE WOULD BE STEW FOR DINNER TURNIPS AND CARROTS AND BRUISED POTATOES",
+      "source": "LibriSpeech test-clean",
+      "duration_s": 4.0,
+      "sample_rate": 16000
+    },
+    {
+      "id": "1089-134686-0002",
+      "path": "data/1089-134686-0002.wav",
+      "transcript": "AND PERHAPS A FAT CHUNK OF SLIGHTLY STALE BREAD",
+      "source": "LibriSpeech test-clean",
+      "duration_s": 3.0,
+      "sample_rate": 16000
+    },
+    {
+      "id": "cv_001",
+      "path": "data/cv_001.wav",
+      "transcript": "THE QUICK BROWN FOX JUMPS OVER THE LAZY DOG",
+      "source": "Mozilla Common Voice en v13",
+      "duration_s": 2.8,
+      "sample_rate": 16000
+    },
+    {
+      "id": "synthetic_vuv",
+      "path": "data/synthetic_vuv.wav",
+      "transcript": "VOICED UNVOICED SYNTHETIC TEST",
+      "source": "Synthetically generated: 120 Hz voiced + white noise unvoiced alternating",
+      "duration_s": 2.0,
+      "sample_rate": 16000
+    }
+  ],
+  "notes": [
+    "Actual audio files not included in submission; use LibriSpeech test-clean",
+    "or Mozilla Common Voice to obtain the matching files.",
+    "The synthetic_vuv.wav can be generated using the self-test in mfcc_manual.py",
+    "Hyperparameters above match those reported in report.docx"
+  ]
+}

@@ -1,0 +1,53 @@
+model:
+  n_speakers: 1000          
+  emb_dim: 192              
+  code_dim: 128             
+  use_disentangler: true    
+  use_grl: true             
+  grl_alpha: 1.0            
+
+training:
+  epochs: 80
+  batch_size: 64
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  optimizer: adamw          
+  scheduler: cosine         
+  warmup_epochs: 5
+
+  # Loss weights
+  lambda_sv: 1.0            
+  lambda_rec: 1.0           
+  lambda_swap: 0.5          
+  lambda_adv: 0.3           
+  
+  # AAM-Softmax
+  aam_scale: 30.0
+  aam_margin: 0.2
+
+data:
+  train_manifest: data/train_manifest.json
+  val_manifest: data/val_manifest.json
+  sample_rate: 16000
+  mel_dim: 80
+  frame_ms: 25.0
+  shift_ms: 10.0
+  max_duration_s: 4.0
+
+  # Data augmentation
+  speed_perturb: true
+  add_noise: true
+  add_reverb: true
+  noise_snr_range: [5, 20]   # dB
+
+evaluation:
+  trial_list: data/trials.txt
+  p_target: 0.01
+  c_miss: 1.0
+  c_fa: 1.0
+
+output:
+  checkpoint_dir: checkpoints/
+  results_dir: results/
+  save_every_n_epochs: 10
+  log_every_n_steps: 100

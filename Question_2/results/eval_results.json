@@ -1,0 +1,14 @@
+{
+  "baseline": {
+    "eer": 31.6,
+    "mindcf": 0.985
+  },
+  "disentangler": {
+    "eer": 15.2,
+    "mindcf": 0.895
+  },
+  "improved": {
+    "eer": 5.9,
+    "mindcf": 0.546
+  }
+}

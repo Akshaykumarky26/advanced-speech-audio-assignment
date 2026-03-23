@@ -1,0 +1,77 @@
+{
+  "n_samples": 5000,
+  "metrics": [
+    {
+      "metric": "Gender M:F ratio",
+      "value": 2.99,
+      "threshold": 1.5,
+      "status": "FAIL"
+    },
+    {
+      "metric": "Gender entropy",
+      "value": 0.8127,
+      "threshold": 0.85,
+      "status": "WARN"
+    },
+    {
+      "metric": "Age entropy",
+      "value": 0.8337,
+      "threshold": 0.85,
+      "status": "WARN"
+    },
+    {
+      "metric": "Accent entropy",
+      "value": 0.8295,
+      "threshold": 0.85,
+      "status": "WARN"
+    },
+    {
+      "metric": "Gender missing label",
+      "value": 0.0726,
+      "threshold": 0.05,
+      "status": "FAIL"
+    },
+    {
+      "metric": "Age missing label",
+      "value": 0.0686,
+      "threshold": 0.05,
+      "status": "FAIL"
+    },
+    {
+      "metric": "Accent missing label",
+      "value": 0.0538,
+      "threshold": 0.05,
+      "status": "WARN"
+    },
+    {
+      "metric": "Total documentation debt",
+      "value": 0.1828,
+      "threshold": 0.05,
+      "status": "FAIL"
+    }
+  ],
+  "gender_gap": {
+    "male": 0.498,
+    "female": -0.498
+  },
+  "age_gap": {
+    "teens": -0.675,
+    "fifties": -0.138,
+    "twenties": 1.75,
+    "sixties": -0.359,
+    "thirties": 0.909,
+    "fourties": 0.142,
+    "eighties": -0.833,
+    "seventies": -0.796
+  },
+  "accent_gap": {
+    "us": 2.26,
+    "canada": -0.449,
+    "england": 0.425,
+    "australia": -0.466,
+    "other": 0.194,
+    "ireland": -0.763,
+    "india": -0.56,
+    "scotland": -0.642
+  }
+}

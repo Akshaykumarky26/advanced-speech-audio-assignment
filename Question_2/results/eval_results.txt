@@ -1,0 +1,3 @@
+baseline: EER=31.6%  minDCF=0.985
+disentangler: EER=15.2%  minDCF=0.895
+improved: EER=5.9%  minDCF=0.546
